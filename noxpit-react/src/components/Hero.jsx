@@ -5,9 +5,9 @@ const slides = [
   {
     slideClass: 'slide-0',
     tag: 'Drivetrain • Best Seller',
-    titleAccent: 'Gear Set',
-    titleLine2: 'Honda',
-    titleOutline: 'REVO',
+    titleAccent: 'Drivetrain',
+    titleLine2: '',
+    titleOutline: '',
     desc: 'Menyalurkan tenaga dari mesin ke roda secara optimal. Material kuat dan presisi untuk daya tahan lebih baik dan pemakaian yang stabil.',
     ghostLabel: 'Lihat Produk',
     stats: [{ num: 'Rp285K', label: 'Harga Terbaik' }, { num: 'OEM', label: 'Certified Quality' }, { num: '1 Yr', label: 'Garansi Resmi' }],
@@ -17,9 +17,9 @@ const slides = [
   {
     slideClass: 'slide-1',
     tag: 'Electrical • New Arrival',
-    titleAccent: 'Stator',
-    titleLine2: 'Assy',
-    titleOutline: 'Vario 125',
+    titleAccent: 'Electrical',
+    titleLine2: '',
+    titleOutline: '',
     desc: 'Komponen kelistrikan premium dengan performa konsisten. Dirancang khusus untuk Honda Vario 125 dengan teknologi winding terkini.',
     ghostLabel: 'Lihat Detail',
     stats: [{ num: 'Rp420K', label: 'Harga Terbaik' }, { num: 'OEM', label: 'Certified Quality' }, { num: '2 Yr', label: 'Garansi Resmi' }],
@@ -29,9 +29,9 @@ const slides = [
   {
     slideClass: 'slide-2',
     tag: 'Engine • Top Pick',
-    titleAccent: 'Cylinder',
-    titleLine2: 'Block',
-    titleOutline: 'Assy MIO',
+    titleAccent: 'Engine',
+    titleLine2: '',
+    titleOutline: '',
     desc: 'Blok silinder presisi tinggi dengan material paduan aluminium terpilih. Memastikan kompresi optimal dan umur mesin yang lebih panjang.',
     ghostLabel: 'Lihat Detail',
     stats: [{ num: 'Rp890K', label: 'Harga Terbaik' }, { num: 'OEM', label: 'Certified Quality' }, { num: '2 Yr', label: 'Garansi Resmi' }],
@@ -130,9 +130,9 @@ export default function Hero() {
             <div className="hero-content">
               <div className="hero-tag">{slide.tag}</div>
               <h1 className="hero-title">
-                <span className="accent">{slide.titleAccent}</span><br />
-                {slide.titleLine2}<br />
-                <span className="line-2">{slide.titleOutline}</span>
+                <span className="accent">{slide.titleAccent}</span>
+                {slide.titleLine2 && <><br />{slide.titleLine2}</>}
+                {slide.titleOutline && <><br /><span className="line-2">{slide.titleOutline}</span></>}
               </h1>
               <p className="hero-desc">{slide.desc}</p>
               <div className="hero-actions">
